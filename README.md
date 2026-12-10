@@ -14,29 +14,31 @@
 </picture>
 </a>
 
+**[Wafer Defect XAI](https://github.com/LabLinkedproject/Wafer_defect_XAI)** · 모형 웨이퍼 결함 검사 시스템 · 2인 팀 팀장 · 2026.05–11
+
 ## 개정 이력
 
 대표 프로젝트에서 현상을 수치로 확인하고, 원인을 좁혀 고친 기록입니다.
 
-| 개정 | 현상 | 원인 | 변경 | 결과 |
-|:---:|---|---|---|---|
-| A | 사진 사이 이동량이 0으로 읽혀 맵 합성이 어긋남 | 아크릴에 비친 링 조명·카메라가 모든 사진의 같은 자리에 찍힘 | 공통 반사 무늬만 제거, 갠트리 이송량으로 사진 배치 | 결함 없는 스캔에서 검사 다이 43/44, 오검출 0 |
-| B | 다이 번호가 좌우로 뒤바뀜 | 갠트리 +X가 웨이퍼 왼쪽 | 스캔 경로와 맵에 축 방향 설정 적용 | 놓침 6 · 오검출 5 → 0 |
-| C | 손으로 옮긴 뒤 스캔 위치가 어긋남 | 위치 센서가 없어 장치가 이동을 모름 | 원점 확인 전에는 자동 스캔 차단(화면·서버 양쪽) | 서버 재시작 뒤 원점 확인 없이는 스캔이 시작되지 않음 |
-| D | 격자를 못 찾아 분석할 수 없는 스캔 | 격자선이 사진 가장자리에 놓여 측정이 흔들림 | 다이 간격을 갠트리 이동량 기준으로 | 분석 불가 스캔 4 → 0 |
-| E | 모델이 고리 모양 결함을 Local로 판정 | 모델 입력이 다이 단위 지도뿐 | 결함 좌표로 고리 각도·선 길이를 재는 근거 검토 | Local(0.96) 기각 → Donut + Scratch |
+| REV | 기록 |
+|:---:|---|
+| **A** | **사진 사이 이동량이 0으로 읽혀 맵 합성이 어긋남**<br>원인 · 아크릴에 비친 링 조명·카메라가 모든 사진의 같은 자리에 찍힘<br>변경 · 공통 반사 무늬만 제거하고, 갠트리 이송량으로 사진 배치<br>결과 · 결함 없는 스캔에서 검사 다이 43/44, 오검출 0 |
+| **B** | **다이 번호가 좌우로 뒤바뀜**<br>원인 · 갠트리 +X 방향이 웨이퍼의 왼쪽<br>변경 · 스캔 경로와 맵에 축 방향 설정 적용<br>결과 · 놓침 6 · 오검출 5 → 0 |
+| **C** | **손으로 옮긴 뒤 스캔 위치가 어긋남**<br>원인 · 위치 센서가 없어 장치가 이동을 모름<br>변경 · 원점 확인 전에는 자동 스캔 차단(화면·서버 양쪽)<br>결과 · 서버 재시작 뒤 원점 확인 없이는 스캔이 시작되지 않음 |
+| **D** | **격자를 못 찾아 분석할 수 없는 스캔**<br>원인 · 격자선이 사진 가장자리에 놓여 측정이 흔들림<br>변경 · 다이 간격을 갠트리 이동량 기준으로<br>결과 · 분석 불가 스캔 4 → 0 |
+| **E** | **모델이 고리 모양 결함을 Local로 판정**<br>원인 · 모델 입력이 다이 단위 지도뿐<br>변경 · 결함 좌표로 고리 각도·선 길이를 재는 근거 검토<br>결과 · Local(0.96) 기각 → Donut + Scratch |
 
 결과 수치는 개선에 사용한 같은 개발 스캔 기준입니다. 자세한 기록은 [Wafer Defect XAI](https://github.com/LabLinkedproject/Wafer_defect_XAI#문제-해결-사례)에 있습니다.
 
 ## 도면 목록
 
-| 도면 | 프로젝트 | 내용 | 역할 | 기술 |
-|---|---|---|---|---|
-| WDX-01 | [Wafer Defect XAI](https://github.com/LabLinkedproject/Wafer_defect_XAI) | 모형 웨이퍼 결함 검사 · 원인 추론 (졸업작품, 2026.05–11) | 2인 팀 팀장 | Python · OpenCV · ONNX · Orange Pi 5 |
-| CB-01 | [CodeBento 웹 콘솔](https://github.com/SOFTBANK-Hackaton-Final-Pink/pink_frontend) | 서버리스 코드 실행 서비스 화면 (SoftBank Hackathon 2025 본선, 6인) | 프론트엔드 단독 | Next.js · TypeScript |
-| CH-01 | [Cherry Chatbot](https://github.com/sungwoocse/SB_Hackathon_Cherry_Chatbot) | SoftBank Hackathon 2025 Term 1 팀 프로젝트 | 프론트엔드 참여 | TypeScript |
-| DQ-01 | [DataQ Seat Watcher](https://github.com/miscellany-lab/dataq-seat-watcher) | 고사장 잔여좌석 OCR 알림 도구 | 개인 | Python · Tesseract |
-| TR-01 | AI 트레이딩 보조 (비공개 저장소) | 사람 승인을 거쳐야만 주문되는 모의 계좌 시스템 | 개인 | Python · Claude Code |
+| 도면 | 프로젝트 | 역할 · 기술 |
+|---|---|---|
+| WDX&nbsp;01 | **[Wafer Defect XAI](https://github.com/LabLinkedproject/Wafer_defect_XAI)**<br>모형 웨이퍼 결함 검사 · 원인 추론 (졸업작품, 2026.05–11) | 2인 팀 팀장<br>Python · OpenCV · ONNX · Orange Pi 5 |
+| CB&nbsp;01 | **[CodeBento 웹 콘솔](https://github.com/SOFTBANK-Hackaton-Final-Pink/pink_frontend)**<br>서버리스 코드 실행 서비스 화면 (SoftBank Hackathon 2025 본선, 6인) | 프론트엔드 단독<br>Next.js · TypeScript |
+| CH&nbsp;01 | **[Cherry Chatbot](https://github.com/sungwoocse/SB_Hackathon_Cherry_Chatbot)**<br>SoftBank Hackathon 2025 Term 1 팀 프로젝트 | 프론트엔드 참여<br>TypeScript |
+| DQ&nbsp;01 | **[DataQ Seat Watcher](https://github.com/miscellany-lab/dataq-seat-watcher)**<br>고사장 잔여좌석 OCR 알림 도구 | 개인<br>Python · Tesseract |
+| TR&nbsp;01 | **AI 트레이딩 보조** (비공개 저장소)<br>사람 승인을 거쳐야만 주문되는 모의 계좌 시스템 | 개인<br>Python · Claude Code |
 
 ## 자재 목록
 
