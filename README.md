@@ -1,11 +1,9 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-compact-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img src="assets/hero-light.svg" width="100%" alt="계장 루프 도면 형식의 배너. 웨이퍼 결함 검사 루프(모터 3개·축 2개 → 촬영 → 맵 합성 → 결함 검출 → 패턴 분류 → 근거 검토 → 원인 추론 → 대시보드)가 신호선으로 이어져 있고, 표제란에 박석영 · 장치·비전·AI 엔지니어, 연락처 scda157@naver.com이 적혀 있다.">
 </picture>
-
-장치를 직접 조립·배선하고, 신호가 장치에서 판단까지 이어지는지 끝까지 확인하는 엔지니어입니다.
-모형 웨이퍼 검사 장치를 만들며 모터 구동·영상 정합·결함 검출·패턴 분류·원인 추론을 한 흐름으로 이었습니다.
-문제 정의·판단·실물 검증은 직접 하고, 구현은 AI 코딩 도구와 협업합니다.
 
 <a href="https://github.com/LabLinkedproject/Wafer_defect_XAI">
 <picture>
@@ -15,6 +13,10 @@
 </a>
 
 **[Wafer Defect XAI](https://github.com/LabLinkedproject/Wafer_defect_XAI)** · 모형 웨이퍼 결함 검사 시스템 · 2인 팀 팀장 · 2026.05–11
+
+장치를 직접 조립·배선하고, 신호가 장치에서 판단까지 이어지는지 끝까지 확인하는 엔지니어입니다.
+모형 웨이퍼 검사 장치를 만들며 모터 구동·영상 정합·결함 검출·패턴 분류·원인 추론을 한 흐름으로 이었습니다.
+문제 정의·판단·실물 검증은 직접 하고, 구현은 AI 코딩 도구와 협업합니다.
 
 ## 개정 이력
 
