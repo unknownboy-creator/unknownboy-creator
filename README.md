@@ -106,12 +106,33 @@
 
 저장소: [Wafer Defect XAI](https://github.com/LabLinkedproject/Wafer_defect_XAI) · [CodeBento 웹 콘솔](https://github.com/SOFTBANK-Hackaton-Final-Pink/pink_frontend) · [Cherry Chatbot](https://github.com/sungwoocse/SB_Hackathon_Cherry_Chatbot) · [DataQ Seat Watcher](https://github.com/miscellany-lab/dataq-seat-watcher) · AI 트레이딩 보조(비공개)
 
+<details>
+<summary>텍스트로 보기</summary>
+
+| 도면 | 프로젝트 | 범위 | 역할 · 기술 |
+|---|---|---|---|
+| WDX-01 | Wafer Defect XAI | 모형 웨이퍼 결함 검사·원인 추론 시스템 (졸업작품, 2026.05–11) | 2인 팀 팀장 · Python · OpenCV · ONNX |
+| CB-01 | CodeBento 웹 콘솔 | 서버리스 코드 실행 서비스 화면. 늦게 오는 비동기 결과를 진행 상태와 실행 기록으로 보여 줌 (SoftBank Hackathon 2025 본선, 6인) | 프론트엔드 단독 · Next.js · TypeScript |
+| CH-01 | Cherry Chatbot | 챗봇 서비스 프론트엔드 초기 구성 (SoftBank Hackathon 2025 Term 1) | 프론트엔드 참여 · TypeScript |
+| DQ-01 | DataQ Seat Watcher | 고사장 잔여좌석 OCR 알림 도구. 자동 접수·차단 우회 없이 설계 (2026.07–08) | 개인 · Python · Tesseract |
+| TR-01 | AI 트레이딩 보조 (비공개) | 위험 점검과 사람 승인을 모두 통과해야만 주문되는 모의 계좌 시스템 | 개인 · Python · Claude Code |
+
+</details>
+
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/panel-bom-compact-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/panel-bom-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/panel-bom-dark.svg">
   <img src="assets/panel-bom-light.svg" width="100%" alt="자재 목록. 장치: Orange Pi 5, NEMA17 스텝모터 3개(두 축), DRV8825 드라이버 3개, USB 카메라·링 조명, 12 V 10 A 전원, 디지털 멀티미터. 소프트웨어: Python·OpenCV·NumPy, PyTorch·ONNX, Flask·JavaScript, Next.js·TypeScript, Linux·Git, Claude Code.">
 </picture>
+
+<details>
+<summary>텍스트로 보기</summary>
+
+- **장치** — Orange Pi 5 × 1 · NEMA17 스텝모터 × 3 (두 축) · DRV8825 드라이버 × 3 · USB 카메라 × 1, 링 조명 · 12 V 10 A 모터 전원 · 디지털 멀티미터 (Vref·전압·도통)
+- **소프트웨어** — Python · OpenCV · NumPy · PyTorch(학습) · ONNX(추론) · Flask · JavaScript · Next.js · TypeScript · Linux(systemd) · Git · AI 코딩 도구(Claude Code)
+
+</details>
 
 ## In English
 
