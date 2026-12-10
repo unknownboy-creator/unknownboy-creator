@@ -23,7 +23,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/panel-approach-compact-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/panel-approach-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/panel-approach-dark.svg">
-  <img src="assets/panel-approach-light.svg" width="100%" alt="일하는 방식: 계측으로 확인하고, 근거로 판정하고, 기록으로 넘긴다. 과열 원인을 교차 교환과 Vref 측정으로 모듈 불량까지 좁힘(Vref 1.58 V 고정), 결함 좌표로 Local 0.96을 기각하고 Donut + Scratch로 판정, 진행 보고서·작동 가이드·인수인계 문서 작성.">
+  <img src="assets/panel-approach-light.svg" width="100%" alt="일하는 방식 세 단계가 신호선으로 이어진 루프: 계측으로 확인하고, 근거로 판정하고, 기록으로 넘긴다. 과열 원인을 교차 교환과 Vref 측정으로 모듈 불량까지 좁힘(Vref 1.58 V 고정), 결함 좌표로 Local 0.96을 기각하고 Donut + Scratch로 판정, 진행 보고서·작동 가이드·인수인계 문서 작성.">
 </picture>
 
 <details>
@@ -63,7 +63,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/panel-bringup-compact-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/panel-bringup-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/panel-bringup-dark.svg">
-  <img src="assets/panel-bringup-light.svg" width="100%" alt="구동부 기동 기록. H1 GPIO busy → 커널 선점 라인 3개(SD카드 전원 라인 포함) 확인, 배선 이설·영구 차단. H2 모터 무반응 → 로직 전원 레귤레이터 없음·EN 풀업, 3.3 V 병렬 공급·EN 접지·전원 단일 분배. H3 한 축 과열 → 교차 교환으로 모듈 불량, Vref 1.58 V 고정 확인, 모듈 분리 후 Vref 0.82·0.82·0.80 V.">
+  <img src="assets/panel-bringup-light.svg" width="100%" alt="구동부 결선도와 기동 기록. 1 GPIO busy → 커널 선점 라인 3개(SD카드 전원 라인 포함) 확인, 배선 이설·영구 차단. 2 모터 무반응 → 로직 전원 레귤레이터 없음·EN 풀업, 3.3 V 병렬 공급·EN 접지·전원 단일 분배. 3 한 축 과열 → 교차 교환으로 모듈 불량, Vref 1.58 V 고정 확인, 모듈 분리 후 Vref 0.82·0.82·0.80 V.">
 </picture>
 
 <details>
@@ -71,9 +71,9 @@
 
 | CHK | 기록 |
 |:---:|---|
-| **H1** | **GPIO 요청이 거부됨 (Device or resource busy)**<br>확인 · 라인별 점유 주체를 조회해 커널이 선점한 라인 3개를 찾음. 그중 1개는 SD카드 전원 라인<br>조치 · 배선 이설, 위험한 라인은 코드에서 영구 차단 |
-| **H2** | **배선·코드가 맞는데 모터 무반응**<br>확인 · 드라이버 확장 보드에 로직 전원 레귤레이터가 없고, EN 핀이 풀업<br>조치 · 3.3 V 병렬 공급, EN 접지 고정, 전원은 한 분배점에서 나누고 신호 접지는 한 점에서만 결선 |
-| **H3** | **한 축만 과열, 전류 조정 불가**<br>확인 · 교차 교환으로 불량이 모듈을 따라감을 확인, 멀티미터로 Vref가 1.58 V에 고정됨을 확인(목표 0.8 V)<br>조치 · 불량 모듈 분리, 세 축 Vref를 0.82 · 0.82 · 0.80 V로 설정 |
+| **1** | **GPIO 요청이 거부됨 (Device or resource busy)**<br>확인 · 라인별 점유 주체를 조회해 커널이 선점한 라인 3개를 찾음. 그중 1개는 SD카드 전원 라인<br>조치 · 배선 이설, 위험한 라인은 코드에서 영구 차단 |
+| **2** | **배선·코드가 맞는데 모터 무반응**<br>확인 · 드라이버 확장 보드에 로직 전원 레귤레이터가 없고, EN 핀이 풀업<br>조치 · 3.3 V 병렬 공급, EN 접지 고정, 전원은 한 분배점에서 나누고 신호 접지는 한 점에서만 결선 |
+| **3** | **한 축만 과열, 전류 조정 불가**<br>확인 · 교차 교환으로 불량이 모듈을 따라감을 확인, 멀티미터로 Vref가 1.58 V에 고정됨을 확인(목표 0.8 V)<br>조치 · 불량 모듈 분리, 세 축 Vref를 0.82 · 0.82 · 0.80 V로 설정 |
 
 </details>
 
@@ -81,56 +81,30 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/panel-roadmap-compact-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/panel-roadmap-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/panel-roadmap-dark.svg">
-  <img src="assets/panel-roadmap-light.svg" width="100%" alt="다음 개정 계획(미구현). 프로젝트: F 실제 검사 결과(좌표·크기·종류)로 입력 교체, G 원인 확률을 설비 기록·정비 이력·과거 웨이퍼 유사도로 재추정, H 리뷰 최소화. 엔지니어: 영어로 설명하기, 광학 검사 원리, 현장 안전과 절차.">
+  <img src="assets/panel-roadmap-light.svg" width="100%" alt="다음 개정 계획(미구현). 현재 루프에서 점선으로 갈라지는 F 결과 파일 입력, G 리뷰 최소화와 샘플링, H 현장 이력으로 원인 우도 재추정, I 승인 범위 공정 보정. 엔지니어 성장: 영어 회화, 광학 검사 원리, 팹 안전 절차.">
 </picture>
 
 <details>
 <summary>텍스트로 보기</summary>
 
-- **F · 실제 검사 결과로 입력 교체** — 모형 촬영 대신 검사 장비가 내는 결함 결과(좌표·크기·종류)를 받아, 패턴·근거·원인 단계를 그대로 돌린다.
-- **G · 원인 확률을 현장 이력으로** — 지금의 원인 우도는 전문가 추정값이다. 설비 기록·정비 이력, 원인이 확인된 과거 웨이퍼와의 유사도로 다시 추정한다.
-- **H · 리뷰 최소화** — 근거가 맞는 웨이퍼는 리뷰 없이 넘기고, 근거가 어긋나거나 애매한 웨이퍼와 구역만 사람에게 보낸다.
-- **영어로 설명하기** — 장비 문제와 조치를 영어로 보고하고 협업할 수 있도록 회화 역량을 키운다.
-- **광학 검사 원리** — 명시야·암시야, 레이저 산란 검사와 감도·nuisance의 관계를 공부한다.
-- **현장 안전과 절차** — 잠금·표지(LOTO), 화학물질 대응 같은 팹 안전 절차를 먼저 익힌다.
+- **F · 실제 검사 결과로 입력 교체** — 모형 촬영 대신 검사 장비가 내는 결함 결과 파일(좌표·크기·종류)을 분류 단계에 바로 넣는다. *검증: 기존 판정과 병행해 패턴 일치율*
+- **G · 리뷰 최소화와 샘플링** — 근거가 맞는 웨이퍼는 통과시키고, 어긋나거나 애매한 웨이퍼만 리뷰한다. 결함이 몰린 구역을 샘플에 우선 반영한다. *검증: 놓친 결함, 리뷰 건수와 시간*
+- **H · 원인 확률을 현장 이력으로** — 전문가 추정 우도를 설비 기록(FDC)·정비 이력, 원인이 확인된 과거 웨이퍼와의 유사도로 다시 추정한다. *검증: 원인 1순위 적중률, 확인 질문 수*
+- **I · 승인 범위의 공정 보정** — 판정과 원인을 수치로 넘겨 다음 로트 레시피를 미세 조정한다. 사람이 승인한 범위 안에서만. *검증: 보정 전후 같은 패턴의 재발률*
+- **엔지니어로서 다음 단계** — 장비 문제와 조치를 영어로 보고하는 회화 역량, 명시야·암시야·레이저 산란 같은 광학 검사 원리, 잠금·표지(LOTO)와 화학물질 대응 같은 팹 안전 절차를 먼저 익힌다.
 
 모두 아직 하지 않은 계획입니다. 프로젝트 쪽 상세는 [현업 적용 방향](https://github.com/LabLinkedproject/Wafer_defect_XAI#로드맵)에 있습니다.
 
 </details>
 
-<a href="https://github.com/SOFTBANK-Hackaton-Final-Pink/pink_frontend">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-codebento-compact-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-codebento-compact-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-codebento-dark.svg">
-  <img src="assets/card-codebento-light.svg" width="100%" alt="CodeBento 웹 콘솔 카드: SoftBank Hackathon 2025 본선, 6인 팀, 프론트엔드 단독. 서버리스 코드 실행 서비스의 화면.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/panel-projects-compact-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/panel-projects-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/panel-projects-dark.svg">
+  <img src="assets/panel-projects-light.svg" width="100%" alt="도면 목록. WDX-01 Wafer Defect XAI(졸업작품, 2인 팀 팀장), CB-01 CodeBento 웹 콘솔(SoftBank Hackathon 2025 본선, 프론트엔드 단독), CH-01 Cherry Chatbot(Term 1, 프론트엔드 참여), DQ-01 DataQ Seat Watcher(개인), TR-01 AI 트레이딩 보조(개인, 비공개).">
 </picture>
-</a>
 
-<a href="https://github.com/sungwoocse/SB_Hackathon_Cherry_Chatbot">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-cherry-compact-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-cherry-compact-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-cherry-dark.svg">
-  <img src="assets/card-cherry-light.svg" width="100%" alt="Cherry Chatbot 카드: SoftBank Hackathon 2025 Term 1 팀 프로젝트, 프론트엔드 참여.">
-</picture>
-</a>
-
-<a href="https://github.com/miscellany-lab/dataq-seat-watcher">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-dataq-compact-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-dataq-compact-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dataq-dark.svg">
-  <img src="assets/card-dataq-light.svg" width="100%" alt="DataQ Seat Watcher 카드: 개인 프로젝트, 고사장 잔여좌석 OCR 알림 도구.">
-</picture>
-</a>
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-trader-compact-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-trader-compact-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-trader-dark.svg">
-  <img src="assets/card-trader-light.svg" width="100%" alt="AI 트레이딩 보조 카드: 개인 프로젝트, 비공개 저장소. 위험 점검과 사람 승인을 통과해야만 주문.">
-</picture>
+저장소: [Wafer Defect XAI](https://github.com/LabLinkedproject/Wafer_defect_XAI) · [CodeBento 웹 콘솔](https://github.com/SOFTBANK-Hackaton-Final-Pink/pink_frontend) · [Cherry Chatbot](https://github.com/sungwoocse/SB_Hackathon_Cherry_Chatbot) · [DataQ Seat Watcher](https://github.com/miscellany-lab/dataq-seat-watcher) · AI 트레이딩 보조(비공개)
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/panel-bom-compact-dark.svg">
